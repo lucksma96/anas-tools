@@ -14,7 +14,7 @@ const drawer = ref(true);
             <v-app-bar-title>Ana's Tools</v-app-bar-title>
         </v-app-bar>
 
-        <v-navigation-drawer class="pt-4" color="grey-lighten-3" v-model="drawer">
+        <v-navigation-drawer v-model="drawer" temporary>
             <v-list>
                 <v-list-item title="Substituição de Texto" link to="/text-substitution"></v-list-item>
             </v-list>
