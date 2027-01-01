@@ -24,22 +24,19 @@ const copyOutput = async () => {
 
 <template>
     <v-container class="py-5">
-        <v-card max-width="1200" class="mx-auto" elevation="2" rounded="xl">
+        <v-card max-width="1200" class="mx-auto px-1 py-3">
             <v-card-item title="Entrada">
                 <v-textarea v-model="inputText" clearable variant="outlined"></v-textarea>
             </v-card-item>
 
             <v-card-text>
-                <v-btn variant="tonal" @click="replaceText">Substituir</v-btn>
+                <v-btn variant="tonal" color="secondary" @click="replaceText">Substituir</v-btn>
             </v-card-text>
 
             <v-card-item title="Saída">
                 <v-textarea id="outputTxt" :model-value="outputText" :readonly="true" variant="outlined"></v-textarea>
+                <v-btn variant="tonal" color="primary" @click="copyOutput">Copiar</v-btn>
             </v-card-item>
-
-            <v-card-actions>
-                <v-btn @click="copyOutput">Copiar</v-btn>
-            </v-card-actions>
         </v-card>
     </v-container>
 </template>
